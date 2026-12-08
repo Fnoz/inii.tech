@@ -1,88 +1,271 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>INII.tech</title>
   <meta name="description" content="INII is a technology company dedicated to developing high-quality iOS and macOS applications, including ColorCard, iFrame, Progress, and Menu AI.">
+  <meta name="theme-color" content="#071A45">
+  <meta property="og:title" content="INII.tech">
+  <meta property="og:description" content="INII is a technology company dedicated to developing high-quality iOS and macOS applications, including ColorCard, iFrame, Progress, and Menu AI.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071A45'/%3E%3Cpath d='M16 17l32 30' stroke='%231E6FF5' stroke-width='10' stroke-linecap='round'/%3E%3Crect x='11' y='12' width='10' height='40' rx='5' fill='%23ffffff'/%3E%3Crect x='43' y='12' width='10' height='40' rx='5' fill='%23ffffff'/%3E%3C/svg%3E">
+  <link rel="preload" href="public/fonts/Ubuntu/Ubuntu-Bold.latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="public/fonts/Ubuntu/Ubuntu-BoldItalic.latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <script src="https://unpkg.com/framer-motion@10.12.16/dist/framer-motion.js"></script>
   <link rel="manifest" href="public/manifest.json">
-  <link rel="icon" href="public/favicon.ico">
-  <style>
-    a {
-      text-decoration: none;
-    }
-  </style>
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="script.js" defer></script>
 </head>
-<body class="ubuntu-regular">
-  <header class="fixed w-full z-50 bg-white">
-    <nav class="mx-auto flex max-w-7xl items-center justify-between p-4 lg:px-8" aria-label="Global">
-      <div class="flex lg:flex-1 items-center">
-        <a href="#" class="-m-1.5 p-1.5 flex items-center gap-2">
-          <div class="relative w-16 h-16">
-            <img src="public/logo.png" alt="INII Logo" width="64" height="64" class="object-contain">
-          </div>
-          <span class="text-2xl ubuntu-bold text-[#120652] text-primary">
-            I<span class="text-[#FFAC3C] text-accent">N</span>II
-          </span>
-        </a>
-      </div>
+<body>
+  <div class="top-sentinel" aria-hidden="true"></div>
 
-      <div class="flex lg:flex-1 lg:justify-end">
-        <a href="mailto:fnoz@inii.tech" class="navbar-email text-sm font-semibold leading-6 text-[#120652] text-primary hover:text-[#363561] hover-text-hover">
-          Email <span class="text-[#FFAC3C] text-accent">Us</span>
-        </a>
-      </div>
+  <header class="nav">
+    <nav class="nav-inner" aria-label="Global">
+      <a href="#top" class="brand" aria-label="INII">
+        <svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <path d="M16 17l32 30" stroke-width="10" stroke-linecap="round"/>
+          <rect x="11" y="12" width="10" height="40" rx="5"/>
+          <rect x="43" y="12" width="10" height="40" rx="5"/>
+        </svg>
+        <span class="brand-word">I<span class="n">N</span>II.TECH</span>
+      </a>
+      <a href="mailto:fnoz@inii.tech" class="btn">Email <span class="n">Us</span></a>
     </nav>
   </header>
 
-  <main class="min-h-screen">
-    <!-- Hero Section -->
-    <div class="relative isolate bg-white pt-24">
-      <div class="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:px-8">
-        <div class="mx-auto max-w-4xl text-center mb-20">
-          <div class="hero-title">
-            <h1 class="text-2xl ubuntu-bold tracking-tight text-[#120652] text-primary sm:text-4xl">
-              Create <span class="text-[#FFAC3C] text-accent">to</span> Innovate:
-              <br>
-              <span class="text-[#FFAC3C] text-accent">〰〰〰〰</span>
-              <br>
-              AI, Health, Efficiency.
-            </h1>
-          </div>
+  <main id="top">
+    <section class="hero">
+      <h1 class="hero-title">
+        <span class="line"><span>Create <span class="n">to</span> Innovate:</span></span>
+        <span class="line"><span class="em">AI, Health, Efficiency.</span></span>
+      </h1>
+      <figure class="hero-quote">
+        <img class="hq-avatar" src="public/avatar/founder.jpg" alt="" width="192" height="192">
+        <blockquote><p>INII is a technology company dedicated to crafting high-quality apps for the Apple ecosystem.</p></blockquote>
+      </figure>
+      <div class="hero-bar" aria-label="Our apps">
+        <div class="hero-chips">
+          <span class="chip"><img src="public/colorcard.png" alt="" width="256" height="256"><span>ColorCard</span></span>
+          <span class="chip"><img src="public/iframe.png" alt="" width="256" height="256"><span>iFrame</span></span>
+          <span class="chip"><img src="public/progress.png" alt="" width="256" height="256"><span>Progress</span></span>
+          <span class="chip"><img src="public/ibs-helper.png" alt="" width="256" height="256"><span>IBS Helper</span></span>
+          <span class="chip"><img src="public/wuduck.png" alt="" width="256" height="256"><span>WuDuck</span></span>
+          <span class="chip"><img src="public/menuai.png" alt="" width="206" height="206"><span>Menu AI</span></span>
         </div>
+        <a class="bar-go" href="#products" aria-label="See all products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </a>
+      </div>
+    </section>
 
-        <div class="hero-features mx-auto max-w-7xl">
-          <div class="mx-auto grid max-w-lg grid-cols-1 gap-6 sm:grid-cols-2 lg:mx-0 lg:max-w-none lg:grid-cols-4">
-            <!-- Feature cards will be inserted here by JavaScript -->
+    <section class="products" id="products" aria-label="Products">
+      <p class="eyebrow">Products</p>
+      <ul class="grid">
+        <li data-reveal style="--i:0">
+          <a class="card" href="https://apps.apple.com/cn/app/id1207354572" target="_blank" rel="noopener">
+            <span class="card-body">
+              <span class="card-icon"><img src="public/colorcard.png" alt="" width="256" height="256"></span>
+              <span class="card-text">
+                <span class="card-name">ColorCard</span>
+                <span class="card-desc">Palette tool for designers.</span>
+              </span>
+            </span>
+            <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </li>
+        <li data-reveal style="--i:1">
+          <a class="card" href="https://apps.apple.com/cn/app/id1209610705" target="_blank" rel="noopener">
+            <span class="card-body">
+              <span class="card-icon"><img src="public/iframe.png" alt="" width="256" height="256"></span>
+              <span class="card-text">
+                <span class="card-name">iFrame</span>
+                <span class="card-desc">Add frames to screenshots.</span>
+              </span>
+            </span>
+            <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </li>
+        <li data-reveal style="--i:2">
+          <a class="card" href="https://apps.apple.com/cn/app/id1460584174" target="_blank" rel="noopener">
+            <span class="card-body">
+              <span class="card-icon"><img src="public/progress.png" alt="" width="256" height="256"></span>
+              <span class="card-text">
+                <span class="card-name">Progress</span>
+                <span class="card-desc">Manage your task progress.</span>
+              </span>
+            </span>
+            <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </li>
+        <li data-reveal style="--i:3">
+          <a class="card" href="https://apps.apple.com/cn/app/id6745562063" target="_blank" rel="noopener">
+            <span class="card-body">
+              <span class="card-icon"><img src="public/ibs-helper.png" alt="" width="256" height="256"></span>
+              <span class="card-text">
+                <span class="card-name">IBS Helper</span>
+                <span class="card-desc">Find your IBS trigger foods.</span>
+              </span>
+            </span>
+            <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </li>
+        <li data-reveal style="--i:4">
+          <a class="card" href="https://apps.apple.com/cn/app/id6759185176" target="_blank" rel="noopener">
+            <span class="card-body">
+              <span class="card-icon"><img src="public/wuduck.png" alt="" width="256" height="256"></span>
+              <span class="card-text">
+                <span class="card-name">WuDuck</span>
+                <span class="card-desc">Stress-free weight loss buddy.</span>
+              </span>
+            </span>
+            <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </li>
+        <li data-reveal style="--i:5">
+          <a class="card" href="https://apps.apple.com/cn/app/id6740474816?mt=12" target="_blank" rel="noopener">
+            <span class="card-body">
+              <span class="card-icon"><img src="public/menuai.png" alt="" width="206" height="206"></span>
+              <span class="card-text">
+                <span class="card-name">Menu AI</span>
+                <span class="card-desc">Ask AI in menu bar.</span>
+              </span>
+            </span>
+            <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="voices" aria-label="Testimonials">
+      <h2 class="eyebrow">What users say</h2>
+      <div class="marquee" data-reveal>
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <figure class="tcard">
+              <span class="q" aria-hidden="true">"</span>
+              <blockquote><b class="hl">ColorCard</b> has transformed my design workflow with its intuitive color scheme management.</blockquote>
+              <figcaption><img class="avatar" src="public/avatar/emily.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="who"><strong>Emily Parker</strong><small>UI Designer</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q" aria-hidden="true">"</span>
+              <blockquote>As a developer, <b class="hl">Progress</b> helps me track project milestones with its clean and straightforward interface.</blockquote>
+              <figcaption><span class="avatar avatar-initials" aria-hidden="true">M</span><span class="who"><strong>Marcus Anderson</strong><small>iOS Developer</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q" aria-hidden="true">"</span>
+              <blockquote><b class="hl">iFrame</b> makes my screenshots look more professional. Clients love it!</blockquote>
+              <figcaption><img class="avatar" src="public/avatar/sofia.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="who"><strong>Sofia Rodriguez</strong><small>Product Manager</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q" aria-hidden="true">"</span>
+              <blockquote><b class="hl">Menu AI</b> boosts my productivity with its convenient menu bar AI features.</blockquote>
+              <figcaption><span class="avatar avatar-initials" aria-hidden="true">J</span><span class="who"><strong>James Wilson</strong><small>Freelancer</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q" aria-hidden="true">"</span>
+              <blockquote>The gradient library in <b class="hl">ColorCard</b> is a goldmine of creative inspiration. Absolutely recommended!</blockquote>
+              <figcaption><img class="avatar" src="public/avatar/isabella.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="who"><strong>Isabella Martinez</strong><small>Graphic Designer</small></span></figcaption>
+            </figure>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <figure class="tcard">
+              <span class="q">"</span>
+              <blockquote><b class="hl">ColorCard</b> has transformed my design workflow with its intuitive color scheme management.</blockquote>
+              <figcaption><img class="avatar" src="public/avatar/emily.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="who"><strong>Emily Parker</strong><small>UI Designer</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q">"</span>
+              <blockquote>As a developer, <b class="hl">Progress</b> helps me track project milestones with its clean and straightforward interface.</blockquote>
+              <figcaption><span class="avatar avatar-initials">M</span><span class="who"><strong>Marcus Anderson</strong><small>iOS Developer</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q">"</span>
+              <blockquote><b class="hl">iFrame</b> makes my screenshots look more professional. Clients love it!</blockquote>
+              <figcaption><img class="avatar" src="public/avatar/sofia.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="who"><strong>Sofia Rodriguez</strong><small>Product Manager</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q">"</span>
+              <blockquote><b class="hl">Menu AI</b> boosts my productivity with its convenient menu bar AI features.</blockquote>
+              <figcaption><span class="avatar avatar-initials">J</span><span class="who"><strong>James Wilson</strong><small>Freelancer</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q">"</span>
+              <blockquote>The gradient library in <b class="hl">ColorCard</b> is a goldmine of creative inspiration. Absolutely recommended!</blockquote>
+              <figcaption><img class="avatar" src="public/avatar/isabella.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="who"><strong>Isabella Martinez</strong><small>Graphic Designer</small></span></figcaption>
+            </figure>
           </div>
         </div>
       </div>
-    </div>
 
-    <!-- App Showcase Section -->
-    <section class="py-6 bg-white">
-      <div class="mx-auto max-w-7xl px-6 lg:px-8">
-        <div class="relative overflow-hidden">
-          <div class="testimonials-container">
-            <!-- Testimonial cards will be inserted here by JavaScript -->
+      <div class="marquee marquee-reverse" data-reveal>
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <figure class="tcard">
+              <span class="q" aria-hidden="true">"</span>
+              <blockquote>The widget feature in <b class="hl">Progress</b> is fantastic! I can track my goals right from my home screen.</blockquote>
+              <figcaption><span class="avatar avatar-initials" aria-hidden="true">O</span><span class="who"><strong>Oliver Thompson</strong><small>Student</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q" aria-hidden="true">"</span>
+              <blockquote>The batch processing feature in <b class="hl">iFrame</b> saves me hours of work. Such a time-saver!</blockquote>
+              <figcaption><img class="avatar" src="public/avatar/mia.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="who"><strong>Mia Johnson</strong><small>Content Creator</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q" aria-hidden="true">"</span>
+              <blockquote><b class="hl">Menu AI</b>'s natural language interaction is superb. It's become an essential tool in my workflow.</blockquote>
+              <figcaption><span class="avatar avatar-initials" aria-hidden="true">L</span><span class="who"><strong>Lucas Bennett</strong><small>Tech Writer</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q" aria-hidden="true">"</span>
+              <blockquote><b class="hl">ColorCard</b>'s export options are perfect for my design team collaboration. We use it every day!</blockquote>
+              <figcaption><img class="avatar" src="public/avatar/rachel.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="who"><strong>Rachel Chen</strong><small>Art Director</small></span></figcaption>
+            </figure>
           </div>
-          <div class="testimonials-pagination flex justify-center mt-3 gap-2">
-            <!-- Pagination dots will be inserted here by JavaScript -->
+          <div class="marquee-group" aria-hidden="true">
+            <figure class="tcard">
+              <span class="q">"</span>
+              <blockquote>The widget feature in <b class="hl">Progress</b> is fantastic! I can track my goals right from my home screen.</blockquote>
+              <figcaption><span class="avatar avatar-initials">O</span><span class="who"><strong>Oliver Thompson</strong><small>Student</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q">"</span>
+              <blockquote>The batch processing feature in <b class="hl">iFrame</b> saves me hours of work. Such a time-saver!</blockquote>
+              <figcaption><img class="avatar" src="public/avatar/mia.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="who"><strong>Mia Johnson</strong><small>Content Creator</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q">"</span>
+              <blockquote><b class="hl">Menu AI</b>'s natural language interaction is superb. It's become an essential tool in my workflow.</blockquote>
+              <figcaption><span class="avatar avatar-initials">L</span><span class="who"><strong>Lucas Bennett</strong><small>Tech Writer</small></span></figcaption>
+            </figure>
+            <figure class="tcard">
+              <span class="q">"</span>
+              <blockquote><b class="hl">ColorCard</b>'s export options are perfect for my design team collaboration. We use it every day!</blockquote>
+              <figcaption><img class="avatar" src="public/avatar/rachel.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="who"><strong>Rachel Chen</strong><small>Art Director</small></span></figcaption>
+            </figure>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- Footer -->
-    <footer class="bg-white py-6">
-      <div class="max-w-4xl mx-auto px-6 text-center">
-        <p class="text-sm text-[#120652] text-primary">© 2025 INII Co., Ltd.</p>
-      </div>
-    </footer>
   </main>
 
-  <script src="script.js"></script>
+  <div class="outro">
+    <section class="cta" aria-label="Contact">
+      <h2 class="cta-title">Let's build something <em class="em">great</em> together.</h2>
+      <a href="mailto:fnoz@inii.tech" class="btn">Email Us</a>
+    </section>
+
+    <footer class="footer">
+    <a href="#top" class="brand" aria-label="INII">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <path d="M16 17l32 30" stroke-width="10" stroke-linecap="round"/>
+        <rect x="11" y="12" width="10" height="40" rx="5"/>
+        <rect x="43" y="12" width="10" height="40" rx="5"/>
+      </svg>
+      <span class="brand-word">I<span class="n">N</span>II.TECH</span>
+    </a>
+    <p class="copyright">© 2027 INII Co., Ltd.</p>
+    </footer>
+  </div>
 </body>
-</html> 
+</html>
